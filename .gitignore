@@ -1,0 +1,11 @@
+target/
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+*.jfr
+*.nvim.log
+LISEZ-MOI.md
+.DS_Store
