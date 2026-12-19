@@ -72,11 +72,8 @@ public class ReservationService {
     }
 
     private Reservation trouver(String idReservation) {
-        if (reservations.size() == 0) {
-            return null;
-        }
         for (Reservation reservation : reservations) {
-            if (reservation.getId() == idReservation) {
+            if (reservation.getId().equals(idReservation)) {
                 return reservation;
             }
         }

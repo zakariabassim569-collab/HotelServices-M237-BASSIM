@@ -1,7 +1,6 @@
 package ma.est.hotelservices.service;
 
 import java.util.ArrayList;
-import java.util.Collections;
 import java.util.List;
 import ma.est.hotelservices.modele.Chambre;
 import ma.est.hotelservices.modele.Demande;
@@ -18,8 +17,9 @@ public class RechercheService {
         }
 
         for (Chambre chambre : chambres) {
-            if (disponibiliteService.disponible(chambre, demande, reservations))
+            if (disponibiliteService.disponible(chambre, demande, reservations)) {
                 resultat.add(chambre);
+            }
         }
         return resultat;
     }
