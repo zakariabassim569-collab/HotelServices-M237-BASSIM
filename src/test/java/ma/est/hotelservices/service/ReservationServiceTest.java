@@ -124,6 +124,16 @@ class ReservationServiceTest {
     }
 
     @Test
+    void consultationAvecIdentifiantEquivalentDoitFonctionner() {
+        Reservation reservation = service.reserver(chambre, demande(5, 10, 2), "C01");
+        String memeIdentifiant = String.format("R%02d", 1);
+
+        Reservation resultat = service.consulter(memeIdentifiant, "C01", false);
+
+        assertSame(reservation, resultat);
+    }
+
+    @Test
     void proprietaireDoitPouvoirAnnulerSaReservation() {
         Reservation reservation = service.reserver(chambre, demande(5, 10, 2), "C01");
 
